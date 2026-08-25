@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PlatformIO: Build SmartBell",
+      "type": "shell",
+      "command": "platformio",
+      "args": ["run", "-d", "esp32-cam-smartbell"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "PlatformIO: Upload SmartBell",
+      "type": "shell",
+      "command": "platformio",
+      "args": ["run", "-d", "esp32-cam-smartbell", "-t", "upload"],
+      "problemMatcher": []
+    },
+    {
+      "label": "PlatformIO: Monitor SmartBell",
+      "type": "shell",
+      "command": "platformio",
+      "args": [
+        "device",
+        "monitor",
+        "-d",
+        "esp32-cam-smartbell",
+        "--baud",
+        "115200",
+        "--rts",
+        "0",
+        "--dtr",
+        "0"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
