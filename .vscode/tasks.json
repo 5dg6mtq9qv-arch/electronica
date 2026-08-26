@@ -4,8 +4,8 @@
     {
       "label": "PlatformIO: Build SmartBell",
       "type": "shell",
-      "command": "platformio",
-      "args": ["run", "-d", "esp32-cam-smartbell"],
+      "command": "bash",
+      "args": ["-lc", "source /usr/share/virtualenvwrapper/virtualenvwrapper.sh && workon electronica && platformio run -d esp32-cam-smartbell"],
       "group": {
         "kind": "build",
         "isDefault": true
@@ -15,26 +15,36 @@
     {
       "label": "PlatformIO: Upload SmartBell",
       "type": "shell",
-      "command": "platformio",
-      "args": ["run", "-d", "esp32-cam-smartbell", "-t", "upload"],
+      "command": "bash",
+      "args": ["-lc", "source /usr/share/virtualenvwrapper/virtualenvwrapper.sh && workon electronica && platformio run -d esp32-cam-smartbell -t upload"],
       "problemMatcher": []
     },
     {
       "label": "PlatformIO: Monitor SmartBell",
       "type": "shell",
-      "command": "platformio",
-      "args": [
-        "device",
-        "monitor",
-        "-d",
-        "esp32-cam-smartbell",
-        "--baud",
-        "115200",
-        "--rts",
-        "0",
-        "--dtr",
-        "0"
-      ],
+      "command": "bash",
+      "args": ["-lc", "source /usr/share/virtualenvwrapper/virtualenvwrapper.sh && workon electronica && platformio device monitor -d esp32-cam-smartbell --baud 115200 --rts 0 --dtr 0"],
+      "problemMatcher": []
+    },
+    {
+      "label": "PlatformIO: Build Arduino Buzzer Pulse",
+      "type": "shell",
+      "command": "bash",
+      "args": ["-lc", "source /usr/share/virtualenvwrapper/virtualenvwrapper.sh && workon electronica && platformio run -d arduino-buzzer-pulse"],
+      "problemMatcher": []
+    },
+    {
+      "label": "PlatformIO: Upload Arduino Buzzer Pulse",
+      "type": "shell",
+      "command": "bash",
+      "args": ["-lc", "source /usr/share/virtualenvwrapper/virtualenvwrapper.sh && workon electronica && platformio run -d arduino-buzzer-pulse -t upload"],
+      "problemMatcher": []
+    },
+    {
+      "label": "PlatformIO: Monitor Arduino Buzzer Pulse",
+      "type": "shell",
+      "command": "bash",
+      "args": ["-lc", "source /usr/share/virtualenvwrapper/virtualenvwrapper.sh && workon electronica && platformio device monitor -d arduino-buzzer-pulse --baud 9600"],
       "problemMatcher": []
     }
   ]

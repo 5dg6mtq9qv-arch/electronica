@@ -8,7 +8,9 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "/home/cristian/Dev/electronica/src",
+                "/home/cristian/Dev/electronica/esp32-cam-smartbell/include",
+                "/home/cristian/Dev/electronica/esp32-cam-smartbell/src",
+                "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/WiFiClientSecure/src",
                 "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/WebServer/src",
                 "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/FS/src",
                 "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/WiFi/src",
@@ -235,7 +237,6 @@
                 "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/Ticker/src",
                 "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/USB/src",
                 "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/Update/src",
-                "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/WiFiClientSecure/src",
                 "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/WiFiProv/src",
                 "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                 ""
@@ -243,7 +244,9 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "/home/cristian/Dev/electronica/src",
+                    "/home/cristian/Dev/electronica/esp32-cam-smartbell/include",
+                    "/home/cristian/Dev/electronica/esp32-cam-smartbell/src",
+                    "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/WiFiClientSecure/src",
                     "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/WebServer/src",
                     "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/FS/src",
                     "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/WiFi/src",
@@ -470,7 +473,6 @@
                     "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/Ticker/src",
                     "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/USB/src",
                     "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/Update/src",
-                    "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/WiFiClientSecure/src",
                     "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/WiFiProv/src",
                     "/home/cristian/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                     ""
